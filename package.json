@@ -15,10 +15,11 @@
     "@cloudflare/itty-router-openapi": "^1.0.1"
   },
   "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@types/node": "^26.0.0",
-    "@cloudflare/vitest-pool-workers": "^0.4.11",
-    "@cloudflare/workers-types": "^4.20240620.0",
-    "@vitest/coverage-istanbul": "^1.5.3",
+    "@vitest/coverage-istanbul": "^4.1.12",
+    "vitest": "^4.1.12",
     "wrangler": "^4.0.0"
   }
 }
